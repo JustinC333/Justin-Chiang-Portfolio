@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TODO: replace with your name and a one-line summary -->
+  <title>[Your Name] | Computer Science Portfolio</title>
+  <meta name="description" content="[Your Name]'s computer science portfolio: projects, skills, resume and contact info.">
+  <meta name="theme-color" content="#0f172a">
+  <!-- Apply saved or system theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <!-- TODO: your initials or name -->
+      <a class="nav-logo" href="#top">[YN]</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero container" id="top">
+      <p class="hero-eyebrow">Hi, I'm</p>
+      <!-- TODO: your name -->
+      <h1 class="hero-title">[Your Name]</h1>
+      <!-- TODO: your headline, e.g. "Computer Science student at X building Y" -->
+      <p class="hero-subtitle">[Your headline: Computer Science student at [School], interested in [area].]</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 class="section-title" id="projects-heading">Projects</h2>
+        <div class="project-grid">
+          <!-- TODO: copy one <article> per project -->
+          <article class="card project-card">
+            <h3 class="card-title">[Project One]</h3>
+            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>[Python]</li><li>[Flask]</li><li>[SQL]</li>
+            </ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">Code</a>
+              <a href="#" target="_blank" rel="noopener">Live demo</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">[Project Two]</h3>
+            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>[Java]</li><li>[Data Structures]</li>
+            </ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">[Project Three]</h3>
+            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>[JavaScript]</li><li>[HTML/CSS]</li>
+            </ul>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener">Code</a>
+              <a href="#" target="_blank" rel="noopener">Live demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 class="section-title" id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <!-- TODO: edit the groups and items -->
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>[Python]</li><li>[Java]</li><li>[C++]</li><li>[JavaScript]</li><li>[SQL]</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul class="tag-list">
+              <li>[React]</li><li>[Node.js]</li><li>[Flask]</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="tag-list">
+              <li>[Git]</li><li>[GitHub]</li><li>[VS Code]</li><li>[Linux]</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container about">
+        <!-- TODO: put a photo at assets/profile.jpg and swap this div for:
+             <img class="about-photo" src="assets/profile.jpg" alt="Photo of [Your Name]"> -->
+        <div class="about-photo about-photo-placeholder" aria-hidden="true">[YN]</div>
+        <div>
+          <h2 class="section-title" id="about-heading">About me</h2>
+          <!-- TODO: your bio -->
+          <p>[A short paragraph about who you are, what you study, and what you enjoy building.]</p>
+          <p>[A second paragraph about your interests, goals, or what you are looking for, such as internships.]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESUME ================= -->
+    <section class="section section-alt" id="resume" aria-labelledby="resume-heading">
+      <div class="container resume">
+        <h2 class="section-title" id="resume-heading">Resume</h2>
+        <p>Want the full picture? Download my resume as a PDF.</p>
+        <!-- TODO: add your resume at assets/resume.pdf -->
+        <a class="btn btn-primary" href="assets/resume.pdf" download>Download resume (PDF)</a>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact">
+        <h2 class="section-title" id="contact-heading">Contact</h2>
+        <p>I'm open to internships, collaborations, and conversations. Reach out any time.</p>
+        <!-- TODO: your real links -->
+        <ul class="contact-links">
+          <li><a href="mailto:[you@example.com]">Email</a></li>
+          <li><a href="https://github.com/[your-username]" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/[your-profile]" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> [Your Name]. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
