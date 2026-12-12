@@ -203,3 +203,10 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 0.5em; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ============ Card extras ============ */
+.card-meta { margin: 0 0 0.4rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.card-note { margin: 1rem 0 0; font-size: 0.9rem; font-style: italic; color: var(--text-muted); }
+.badge { display: inline-block; padding: 0.05rem 0.5rem; border-radius: 999px; background: #fef3c7; color: #92400e; text-transform: none; letter-spacing: 0; }
+[data-theme="dark"] .badge { background: #3f2e0a; color: #fcd34d; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

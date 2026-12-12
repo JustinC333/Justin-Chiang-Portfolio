@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- TODO: replace with your name and a one-line summary -->
-  <title>[Your Name] | Computer Science Portfolio</title>
-  <meta name="description" content="[Your Name]'s computer science portfolio: projects, skills, resume and contact info.">
+  <title>Justin Chiang | Software Engineer Portfolio</title>
+  <meta name="description" content="Justin Chiang, Computer Science student at UC San Diego building full-stack apps and AI agents. Projects, skills, resume and contact.">
   <meta name="theme-color" content="#0f172a">
   <!-- Apply saved or system theme before paint to avoid a flash -->
   <script>
@@ -25,8 +24,7 @@
 
   <header class="site-header">
     <nav class="nav container" aria-label="Main">
-      <!-- TODO: your initials or name -->
-      <a class="nav-logo" href="#top">[YN]</a>
+      <a class="nav-logo" href="#top" aria-label="Justin Chiang, back to top">JC</a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span class="nav-toggle-bar"></span>
@@ -53,10 +51,8 @@
     <!-- ================= HERO ================= -->
     <section class="hero container" id="top">
       <p class="hero-eyebrow">Hi, I'm</p>
-      <!-- TODO: your name -->
-      <h1 class="hero-title">[Your Name]</h1>
-      <!-- TODO: your headline, e.g. "Computer Science student at X building Y" -->
-      <p class="hero-subtitle">[Your headline: Computer Science student at [School], interested in [area].]</p>
+      <h1 class="hero-title">Justin Chiang</h1>
+      <p class="hero-subtitle">4th-year Computer Science student at UC San Diego building full-stack apps and AI agents with Python, TypeScript, React and FastAPI.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">View my work</a>
         <a class="btn btn-ghost" href="#contact">Get in touch</a>
@@ -68,39 +64,62 @@
       <div class="container">
         <h2 class="section-title" id="projects-heading">Projects</h2>
         <div class="project-grid">
-          <!-- TODO: copy one <article> per project -->
           <article class="card project-card">
-            <h3 class="card-title">[Project One]</h3>
-            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <p class="card-meta">Internship &middot; Illumia</p>
+            <h3 class="card-title">SSO Triage Console</h3>
+            <p class="card-text">An internal tool that pinpoints why a customer's SSO login fails across the identity provider, AWS Cognito, and backend apps. I added HAR file support with a new parser and upload dispatcher, refactored core logic into a shared services layer, built X.509 certificate expiration checks, and wrote a scoped Confluence search connector, backed by 140+ tests. Now used by support engineers to speed up SSO troubleshooting.</p>
             <ul class="tag-list" aria-label="Technologies">
-              <li>[Python]</li><li>[Flask]</li><li>[SQL]</li>
+              <li>FastAPI</li><li>React</li><li>TypeScript</li><li>AWS Cognito</li><li>Docker</li><li>pytest</li>
+            </ul>
+            <p class="card-note">Code is private</p>
+          </article>
+
+          <article class="card project-card">
+            <p class="card-meta">Internship &middot; Illumia</p>
+            <h3 class="card-title">Release Agent</h3>
+            <p class="card-text">An AI agent that checks release readiness by joining each Jira story with its code changes and QA evidence, catching code and business-logic bugs that no single reviewer sees. I owned the problem definition, scoped the V1 daily check, and led build-vs-buy research comparing tools like CodeRabbit and SonarQube for a leadership presentation. Now in use by the engineering team to support release sign-off.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>AI Agents</li><li>Claude</li><li>Jira</li><li>Requirements</li><li>Research</li>
+            </ul>
+            <p class="card-note">Code is private</p>
+          </article>
+
+          <article class="card project-card">
+            <p class="card-meta">UCSD CSE 190 &middot; Solo</p>
+            <h3 class="card-title">Spotify AI Agent</h3>
+            <p class="card-text">A conversational agent that controls Spotify through natural language, using 22 tools for search, playback and playlists. Guardrails are enforced in code, not just the prompt: write actions need confirmation, risky actions are blocked, and writes are rate limited. An eval harness of 13 scenarios (pass@5) scored 98% on Claude Haiku and 100% on Sonnet, with no guardrail bypasses.</p>
+            <ul class="tag-list" aria-label="Technologies">
+              <li>Python</li><li>Claude API</li><li>Spotify Web API</li><li>Evals</li>
             </ul>
             <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">Code</a>
-              <a href="#" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/JustinC333/spotify-agent-project" target="_blank" rel="noopener">Code<span class="visually-hidden"> for Spotify AI Agent (opens in new tab)</span></a>
+              <a href="https://youtu.be/tfq9G0hcy9k" target="_blank" rel="noopener">Demo video<span class="visually-hidden"> for Spotify AI Agent (opens in new tab)</span></a>
             </div>
           </article>
 
           <article class="card project-card">
-            <h3 class="card-title">[Project Two]</h3>
-            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <p class="card-meta">UCSD CSE 190 &middot; Solo</p>
+            <h3 class="card-title">Receipt Scanner &amp; Expense Tracker</h3>
+            <p class="card-text">A web app that uses Claude's vision to pull merchant, date, totals and line items from receipt photos, with batch upload, side-by-side review, and a spending dashboard. Every user correction becomes a rule injected into future prompts, so extraction improves over time. A Python eval harness measured 96% average field accuracy.</p>
             <ul class="tag-list" aria-label="Technologies">
-              <li>[Java]</li><li>[Data Structures]</li>
+              <li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>SQLite</li><li>Claude API</li><li>Tailwind CSS</li>
             </ul>
             <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">Code</a>
+              <a href="https://github.com/JustinC333/receipt-scanner-project" target="_blank" rel="noopener">Code<span class="visually-hidden"> for Receipt Scanner (opens in new tab)</span></a>
+              <a href="https://youtu.be/VKylNWob-K8" target="_blank" rel="noopener">Demo video<span class="visually-hidden"> for Receipt Scanner (opens in new tab)</span></a>
             </div>
           </article>
 
           <article class="card project-card">
-            <h3 class="card-title">[Project Three]</h3>
-            <p class="card-text">[One or two sentences on what it does, the problem it solves, and your role.]</p>
+            <p class="card-meta">Personal &middot; <span class="badge">In progress</span></p>
+            <h3 class="card-title">Easy Trip</h3>
+            <p class="card-text">An AI-powered US trip planner that generates itineraries with the Claude API. The homepage and Vercel deployment are live, and a multi-step trip planning form is in progress.</p>
             <ul class="tag-list" aria-label="Technologies">
-              <li>[JavaScript]</li><li>[HTML/CSS]</li>
+              <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>Claude API</li>
             </ul>
             <div class="card-links">
-              <a href="#" target="_blank" rel="noopener">Code</a>
-              <a href="#" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/JustinC333/Easy-Trip" target="_blank" rel="noopener">Code<span class="visually-hidden"> for Easy Trip (opens in new tab)</span></a>
+              <a href="https://easy-trip-steel.vercel.app" target="_blank" rel="noopener">Live demo<span class="visually-hidden"> for Easy Trip (opens in new tab)</span></a>
             </div>
           </article>
         </div>
@@ -112,23 +131,28 @@
       <div class="container">
         <h2 class="section-title" id="skills-heading">Skills</h2>
         <div class="skills-grid">
-          <!-- TODO: edit the groups and items -->
           <div class="skill-group">
             <h3>Languages</h3>
             <ul class="tag-list">
-              <li>[Python]</li><li>[Java]</li><li>[C++]</li><li>[JavaScript]</li><li>[SQL]</li>
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li>
             </ul>
           </div>
           <div class="skill-group">
             <h3>Frameworks &amp; Libraries</h3>
             <ul class="tag-list">
-              <li>[React]</li><li>[Node.js]</li><li>[Flask]</li>
+              <li>React</li><li>Next.js</li><li>FastAPI</li><li>Tailwind CSS</li><li>Prisma</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3>Tools</h3>
+            <h3>AI</h3>
             <ul class="tag-list">
-              <li>[Git]</li><li>[GitHub]</li><li>[VS Code]</li><li>[Linux]</li>
+              <li>Claude API</li><li>MCP</li><li>AI Agents</li><li>Evals</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; Platforms</h3>
+            <ul class="tag-list">
+              <li>Supabase</li><li>AWS Cognito</li><li>Docker</li><li>pytest</li><li>Git</li><li>Jira</li>
             </ul>
           </div>
         </div>
@@ -138,14 +162,13 @@
     <!-- ================= ABOUT ================= -->
     <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container about">
-        <!-- TODO: put a photo at assets/profile.jpg and swap this div for:
-             <img class="about-photo" src="assets/profile.jpg" alt="Photo of [Your Name]"> -->
-        <div class="about-photo about-photo-placeholder" aria-hidden="true">[YN]</div>
+        <!-- Optional: put a photo at assets/profile.jpg and swap this div for:
+             <img class="about-photo" src="assets/profile.jpg" alt="Photo of Justin Chiang"> -->
+        <div class="about-photo about-photo-placeholder" aria-hidden="true">JC</div>
         <div>
           <h2 class="section-title" id="about-heading">About me</h2>
-          <!-- TODO: your bio -->
-          <p>[A short paragraph about who you are, what you study, and what you enjoy building.]</p>
-          <p>[A second paragraph about your interests, goals, or what you are looking for, such as internships.]</p>
+          <p>I'm Justin, a 4th-year Computer Science student at UC San Diego, graduating in June 2027. I like building things people actually use, from full-stack web apps to AI agents. As an intern on Illumia's Innovation &amp; AI Lab, I shipped features for an internal SSO troubleshooting tool and defined an AI release-readiness agent, both now used by the team.</p>
+          <p>I'm looking for new grad roles in software engineering, AI, or full-stack, front-end, or back-end development. Outside of code, I'm usually hiking or planning my next trip. I've visited 8 national parks in the past 12 months.</p>
         </div>
       </div>
     </section>
@@ -155,8 +178,8 @@
       <div class="container resume">
         <h2 class="section-title" id="resume-heading">Resume</h2>
         <p>Want the full picture? Download my resume as a PDF.</p>
-        <!-- TODO: add your resume at assets/resume.pdf -->
-        <a class="btn btn-primary" href="assets/resume.pdf" download>Download resume (PDF)</a>
+        <!-- TODO: add your resume at assets/resume.pdf (this button won't work until you do) -->
+        <a class="btn btn-primary" href="assets/resume.pdf" download="Justin-Chiang-Resume.pdf">Download resume (PDF)</a>
       </div>
     </section>
 
@@ -164,12 +187,12 @@
     <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="container contact">
         <h2 class="section-title" id="contact-heading">Contact</h2>
-        <p>I'm open to internships, collaborations, and conversations. Reach out any time.</p>
-        <!-- TODO: your real links -->
+        <p>I'm looking for new grad roles starting in 2027. Reach out any time.</p>
         <ul class="contact-links">
-          <li><a href="mailto:[you@example.com]">Email</a></li>
-          <li><a href="https://github.com/[your-username]" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/[your-profile]" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:justinchiang333@gmail.com">Email</a></li>
+          <li><a href="https://github.com/JustinC333" target="_blank" rel="noopener">GitHub</a></li>
+          <!-- TODO: add your LinkedIn URL and uncomment
+          <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li> -->
         </ul>
       </div>
     </section>
@@ -177,7 +200,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; <span id="year"></span> [Your Name]. Built with HTML, CSS and JavaScript.</p>
+      <p>&copy; <span id="year"></span> Justin Chiang. Built with HTML, CSS and JavaScript.</p>
     </div>
   </footer>
 </body>
