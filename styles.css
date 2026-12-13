@@ -157,7 +157,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0 0 0.5em; }
 
 /* ============ About ============ */
 .about { display: grid; grid-template-columns: 220px 1fr; gap: 3rem; align-items: center; }
-.about-photo { width: 220px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 4px solid var(--surface); box-shadow: var(--shadow); }
+.about-photo { width: 220px; height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; border: 4px solid var(--surface); box-shadow: var(--shadow); }
 .about-photo-placeholder { display: grid; place-items: center; background: var(--tag-bg); color: var(--tag-text); font-size: 3rem; font-weight: 800; }
 .about p { color: var(--text-muted); max-width: 65ch; }
 
